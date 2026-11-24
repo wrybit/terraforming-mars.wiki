@@ -1,5 +1,3 @@
-# Installation
-
 | [A · Quick](#a--quick-install) | [B · Manual](#b--manual-install) | [C · AI agents](#c--ai-agents) |
 |---|---|---|
 | One command, a few questions | Step by step | Commands with checks |
