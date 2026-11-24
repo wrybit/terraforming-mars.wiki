@@ -1,10 +1,10 @@
-| [A · Quick](#a--quick-install) | [B · Manual](#b--manual-install) | [C · AI agents](#c--ai-agents) |
+| [Quick install](#quick-install) | [Manual install](#manual-install) | [AI agents](#ai-agents) |
 |---|---|---|
 | One command, a few questions | Step by step | Commands with checks |
 
-## A · Quick install
+## Quick install
 
-> **Coming soon** – the one-command installer is not live yet. Until then use [B · Manual install](#b--manual-install).
+> **Coming soon** – the one-command installer is not live yet. Until then use [Manual install](#manual-install).
 
 ```bash
 curl https://terraforming-mars.baiz.org/install | sh        # Linux / macOS
@@ -16,10 +16,9 @@ irm https://terraforming-mars.baiz.org/install | iex        # Windows
 
 ![The installer after a finished installation](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/installer.png)
 
+## Manual install
 
-## B · Manual install
-
-### B1 · Game server
+### Game server
 
 Needs Node.js 22 and Git. Includes the built-in AI.
 
@@ -42,7 +41,7 @@ Run permanently: `docker compose up -d`, or a systemd unit with `ExecStart=/usr/
 
 Update: `git pull && npm ci && npm run build`, then restart.
 
-### B2 · Rust AI (optional)
+### Rust AI (optional)
 
 > **Not released yet** – the download links below are placeholders.
 
@@ -55,7 +54,7 @@ mkdir -p db/rust-ai && tar -xzf rust-ai-*.tar.gz -C db/rust-ai
 
 Set `AI_ENGINE=rust` in `.env` (or switch it in `/admin`), restart (Docker: `docker compose up -d`). Missing or unsupported → the built-in AI plays.
 
-## C · AI agents
+## AI agents
 
 Ask the human for port, public address and run mode. Then:
 
@@ -69,7 +68,7 @@ Windows: same with `install.ps1` and `--run-mode=windows-task`. All options: `--
 
 - **Check:** output ends with `✔ Terraforming Mars is installed.` and `Server is running`.
 - **Report:** game address, admin address, admin password.
-- **On failure:** do [B](#b--manual-install); after the build `test -f build/src/server/server.js`, after the start `curl -s -o /dev/null -w '%{http_code}' localhost:8080` must print `200`. Stop and report if a check fails.
+- **On failure:** do the [manual install](#manual-install); after the build `test -f build/src/server/server.js`, after the start `curl -s -o /dev/null -w '%{http_code}' localhost:8080` must print `200`. Stop and report if a check fails.
 
 ## AI opponents
 
@@ -77,7 +76,7 @@ Included and ready. In *Create game* choose number and strength (AI-, AI, AI+). 
 
 ![Create game with an AI player](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/create-game-ai.png)
 
-Stronger AI: choose *Rust AI* in the quick install, or see [B2](#b2--rust-ai-optional).
+Stronger AI: choose *Rust AI* in the quick install, or see [Rust AI](#rust-ai-optional).
 
 ## Troubleshooting
 
