@@ -3,7 +3,7 @@
 Overview of your server. Back to [[Admin]] · Pages: **Dashboard** · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[Push|Admin-Push]] · [[Settings|Admin-Settings]] · [[Raw data|Admin-Raw-data]]
 
 
-![Dashboard](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/dashboard.jpg)
+![Dashboard](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/dashboard-overview.jpg)
 
 **Refresh** reloads all cards; the time next to it shows when they were read.
 
