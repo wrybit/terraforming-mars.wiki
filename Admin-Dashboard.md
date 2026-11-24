@@ -1,16 +1,7 @@
 # Admin: Dashboard
 
-The administration of your server. Pages: **Dashboard** · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[Push|Admin-Push]] · [[Settings|Admin-Settings]] · [[Raw data|Admin-Raw-data]]
+Overview of your server. Back to [[Admin]] · Pages: **Dashboard** · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[Push|Admin-Push]] · [[Settings|Admin-Settings]] · [[Raw data|Admin-Raw-data]]
 
-## Log in
-
-Open `https://<your-server>/admin` and enter the **server ID** – the value of `SERVER_ID` in the `.env` file (the installer asks for it). The browser keeps the login for the [login duration](Admin-Settings#access); the passphrase never goes into an address.
-
-![Login](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/login.png)
-
-**Log out** (top right) ends the login in this browser. Changing the passphrase ends every admin login.
-
-## Overview
 
 ![Dashboard](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/dashboard.jpg)
 

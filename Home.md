@@ -17,7 +17,7 @@ A fan-made web version of *Terraforming Mars* with a redesigned interface, a lob
 - [[Docker]]
 - [[Configuration]] – the `.env` file
 - [[Databases]] – SQLite, PostgreSQL, files
-- Admin pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[Push|Admin-Push]] · [[Settings|Admin-Settings]] · [[Raw data|Admin-Raw-data]]
+- [[Admin]] – log in, then: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[Push|Admin-Push]] · [[Settings|Admin-Settings]] · [[Raw data|Admin-Raw-data]]
 
 ## News
 - [[Changelog]] – what changed, day by day

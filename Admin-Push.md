@@ -1,6 +1,6 @@
 # Admin: Push
 
-The browser notifications of the [[Lobby]]. Pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games]] · [[Players|Admin-Players]] · **Push** · [[Settings|Admin-Settings]] · [[Raw data|Admin-Raw-data]]
+The browser notifications of the [[Lobby]]. Back to [[Admin]] · Pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games]] · [[Players|Admin-Players]] · **Push** · [[Settings|Admin-Settings]] · [[Raw data|Admin-Raw-data]]
 
 ![Push](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/push.jpg)
 

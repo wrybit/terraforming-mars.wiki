@@ -1,6 +1,6 @@
 # Admin: Raw data
 
-The server's data as JSON, for debugging and your own tools. Pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[Push|Admin-Push]] · [[Settings|Admin-Settings]] · **Raw data**
+The server's data as JSON, for debugging and your own tools. Back to [[Admin]] · Pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[Push|Admin-Push]] · [[Settings|Admin-Settings]] · **Raw data**
 
 ![Raw data](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/raw.jpg)
 

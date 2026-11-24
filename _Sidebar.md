@@ -14,7 +14,7 @@
 - [[Configuration]]
 - [[Databases]]
 
-**Admin**
+**[[Admin]]**
 - [[Dashboard|Admin-Dashboard]]
 - [[Games|Admin-Games]]
 - [[Players|Admin-Players]]

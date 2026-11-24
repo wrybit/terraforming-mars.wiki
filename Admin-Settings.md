@@ -1,6 +1,6 @@
 # Admin: Settings
 
-Pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[Push|Admin-Push]] · **Settings** · [[Raw data|Admin-Raw-data]]
+Back to [[Admin]] · Pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[Push|Admin-Push]] · **Settings** · [[Raw data|Admin-Raw-data]]
 
 Every server setting in the browser – no need to edit the `.env` file by hand. One tab per area; jump to it:
 
