@@ -6,8 +6,6 @@
 
 > **Coming soon** – the one-command installer is not live yet. Until then use [B · Manual install](#b--manual-install).
 
-![The installer after a finished installation](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/installer.png)
-
 ```bash
 curl https://terraforming-mars.baiz.org/install | sh        # Linux / macOS
 ```
@@ -15,6 +13,9 @@ curl https://terraforming-mars.baiz.org/install | sh        # Linux / macOS
 ```powershell
 irm https://terraforming-mars.baiz.org/install | iex        # Windows
 ```
+
+![The installer after a finished installation](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/installer.png)
+
 
 ## B · Manual install
 
