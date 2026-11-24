@@ -4,8 +4,6 @@
 
 ## Quick install
 
-> **Coming soon** – the one-command installer is not live yet. Until then use [Manual install](#manual-install).
-
 ```bash
 curl https://terraforming-mars.baiz.org/install | sh        # Linux / macOS
 ```
