@@ -50,7 +50,7 @@ sha256sum -c rust-ai-1.10-linux-x64.tar.gz.sha256
 mkdir -p db/rust-ai && tar -xzf rust-ai-1.10-linux-x64.tar.gz -C db/rust-ai
 ```
 
-Set `AI_ENGINE=rust` in `.env` (or switch it in `/admin`), restart (Docker: `docker compose up -d`). Missing or unsupported → the built-in AI plays.
+Set `AI_ENGINE=rust` in `.env` (or switch it in `/admin`), restart (Docker: `docker compose up -d`). Missing or unsupported → the built-in AI plays. Once installed, the Rust AI updates itself (see [Admin settings](Admin-Settings#ai-opponents)).
 
 ## AI agents
 
