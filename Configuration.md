@@ -30,8 +30,8 @@ An empty value or a missing line means *default*. Variables set when the process
 
 | Key | Default | What it does |
 |---|---|---|
-| `RUST_BOT_BINARY` | `db/rust-ai/bot` | Path of the Rust AI program. |
-| `RUST_BOT_DATA` | `db/rust-ai/data` | Folder with the Rust AI's data. |
+| `RUST_BOT_BINARY` | `db/rust-ai/bot` (`bot.exe` on Windows) | Path of the Rust AI program. |
+| `RUST_BOT_DATA` | `db/rust-ai/data` | Data folder of the Rust AI. Release packages carry their data built in; files here override it. |
 | `LOG_LENGTH` | `50` | Lines of history in the game log. Read at build time – rebuild after changing. |
 | `SERVER_SETTINGS_FILE` | `.env` | File the admin settings page reads and writes. |
 | `LOBBY_FILE` | `db/lobby.json` | Open lobby rooms (survive restarts). |

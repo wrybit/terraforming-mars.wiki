@@ -41,13 +41,13 @@ Update: `git pull && npm ci && npm run build`, then restart.
 
 ### Rust AI (optional)
 
-> **Not released yet** – the download links below are placeholders.
-
-Not a separate service: a single program the game server starts itself. Runs on Linux and in Docker (also on macOS/Windows).
+Not a separate service: a single program the game server starts itself, with its data built in. The installer offers it; by hand, take the package for your system from the [latest Rust AI release](https://github.com/wrybit/terraforming-mars/releases/tag/rust-ai-1.10) – `linux-x64`, `linux-arm64`, `macos-arm64`, `macos-x64` or `windows-x64`. In Docker always use a **Linux** package (`linux-arm64` on Apple silicon).
 
 ```bash
-curl -LO https://github.com/wrybit/terraforming-mars/releases/download/rust-ai-vX.Y.Z/rust-ai-vX.Y.Z-linux-x64.tar.gz   # or linux-arm64
-mkdir -p db/rust-ai && tar -xzf rust-ai-*.tar.gz -C db/rust-ai
+curl -LO https://github.com/wrybit/terraforming-mars/releases/download/rust-ai-1.10/rust-ai-1.10-linux-x64.tar.gz
+curl -LO https://github.com/wrybit/terraforming-mars/releases/download/rust-ai-1.10/rust-ai-1.10-linux-x64.tar.gz.sha256
+sha256sum -c rust-ai-1.10-linux-x64.tar.gz.sha256
+mkdir -p db/rust-ai && tar -xzf rust-ai-1.10-linux-x64.tar.gz -C db/rust-ai
 ```
 
 Set `AI_ENGINE=rust` in `.env` (or switch it in `/admin`), restart (Docker: `docker compose up -d`). Missing or unsupported → the built-in AI plays.
