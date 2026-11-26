@@ -20,7 +20,7 @@ The game runs on <http://localhost:8080>. The first build takes a few minutes.
 | `restart: unless-stopped` | Starts again after a crash, a reboot – and after **Restart server** in the admin pages. |
 | `ports: 8080:8080` | Host port : container port. |
 | `tm-db` volume | The `db` folder with all games, lobby and chat. Survives rebuilds. |
-| `./db/rust-ai` | Optional Rust AI, writable so it can update itself. Empty folder: the built-in AI plays. |
+| `./db/rust-ai` | Optional Rust AI, writable so **Install now** in the admin page can update it. Empty folder: the built-in AI plays. |
 
 ## Your settings
 
@@ -54,7 +54,7 @@ Set `POSTGRES_HOST` in `.env` – see [[Databases]]. A database on the same host
 
 ## Rust AI
 
-Unpack the Rust AI package for **Linux** into `./db/rust-ai` (the container is Linux, also on a Mac or Windows host) and restart. See [[Installation]]. It then updates itself – the folder must be writable for the container user (`node`, uid 1000); otherwise the admin page says *read-only*.
+Unpack the Rust AI package for **Linux** into `./db/rust-ai` (the container is Linux, also on a Mac or Windows host) and restart. See [[Installation]]. New versions are installed with **Install now** in the admin page – the folder must be writable for the container user (`node`, uid 1000); otherwise the admin page says *read-only*.
 
 ## Everyday commands
 

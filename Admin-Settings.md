@@ -87,9 +87,8 @@ Live processor, core and memory load, split into game server, AI and other progr
 | AI engine | `AI_ENGINE` | Program that plays the AI seats of new games: TypeScript or Rust. Running games keep theirs. | TypeScript |
 | TypeScript as a stand-in | `AI_TYPESCRIPT_FALLBACK` | On: settings the Rust AI cannot play get the TypeScript AI, and it decides when the Rust AI drops out mid-game. Off: such settings count as not compatible with the AI; mid-game a standard move decides. | On |
 | Fallback to TypeScript after (ms) | `AI_RUST_EXTRA_WAIT_MS` | Extra time on top of the thinking time. Without an answer of the Rust AI by then, the TypeScript AI decides. | `10000` |
-| Update the Rust AI automatically | `RUST_AI_AUTO_UPDATE` | Checks GitHub every 6 hours for a newer Rust AI, tests it and swaps it in. Running games keep their AI. Off: only with the button under *What the AI can play*. | On |
 
-The Rust AI needs the Rust AI package – see [[Installation]]. Updates replace an installed Rust AI only; they never install it, and never go back to an older version.
+The Rust AI needs the Rust AI package – see [[Installation]].
 
 ### Strength of the Rust AI
 
@@ -110,7 +109,7 @@ One column per strength (Easy `AI-`, Normal `AI`, Hard `AI+`). Keys follow `AI_<
 
 Lists the expansions, options and boards each AI engine supports. Settings outside this list make a game *not compatible with the AI* (or hand the seat to the TypeScript stand-in). The Rust column stays empty until the Rust AI package is installed.
 
-Below the version line: the result of the last update check (*Up to date*, *Version … is available*, *Updated to version …*) with **Check now** and, when a newer version waits, **Install now**. The replaced version is kept in `db/rust-ai/.previous` – copy it back to undo an update.
+Below the version line: the result of the last update check – *Up to date*, *Version … is available* or *Updated to version …*. The server looks on GitHub every 6 hours but never installs on its own. Next to it: **Check now** and, when a newer version waits, **Install now** – the only way an update gets installed. It never installs the Rust AI where there is none, and never goes back to an older version. The replaced version is kept in `db/rust-ai/.previous` – copy it back to undo an update.
 
 ### Training data
 
