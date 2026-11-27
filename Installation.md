@@ -41,7 +41,7 @@ Update: see [[Updating]].
 
 ### Rust AI
 
-Plays the AI seats. Without it, *Create game* offers no AI players. Not a separate service: a single program the game server starts itself, with its data built in. The installer offers it; by hand, take the package for your system from the [Rust AI releases](https://github.com/wrybit/terraforming-mars/releases) (newest `rust-ai-…` on top) – `linux-x64`, `linux-arm64`, `macos-arm64`, `macos-x64` or `windows-x64`. In Docker always use a **Linux** package (`linux-arm64` on Apple silicon).
+Plays the AI seats. Without it, *Create game* offers no AI players. Not a separate service: a single program the game server starts itself, with its data built in. The installer sets it up by default; by hand, take the package for your system from the [Rust AI releases](https://github.com/wrybit/terraforming-mars/releases) (newest `rust-ai-…` on top) – `linux-x64`, `linux-arm64`, `macos-arm64`, `macos-x64` or `windows-x64`. In Docker always use a **Linux** package (`linux-arm64` on Apple silicon).
 
 ```bash
 v=1.12                       # newest version from the releases page
@@ -75,7 +75,7 @@ With the [Rust AI](#rust-ai) installed: in *Create game* choose number and stren
 
 ![Create game with an AI player](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/create-game-ai.png)
 
-The AI players need the Rust AI: choose *Rust AI* in the quick install, or see [Rust AI](#rust-ai).
+The AI players need the Rust AI. The quick install sets it up by default (choose *No AI* to skip it); by hand see [Rust AI](#rust-ai).
 
 ## Troubleshooting
 
