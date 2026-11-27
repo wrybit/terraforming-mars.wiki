@@ -101,9 +101,9 @@ Who may log in and how.
 
 [Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · **Export** · [Push](#push) · [Technical](#technical)
 
-Share finished games for the AI training: every finished game (default), a button per game, or off; anonymous by default. All details: [[Sharing game data]].
+Share finished games for the AI training: every finished game (default), a button per game, or off; anonymous by default. The receiver is fixed and shown read-only; **Test connection** checks that your server reaches it. All details: [[Sharing game data]].
 
-![Export tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/export.png)
+![Export tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/export-receiver.png)
 
 ## Push
 

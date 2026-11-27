@@ -6,13 +6,13 @@ Every finished game is shared by default, anonymously. You can switch to a butto
 
 **Admin → Settings → Export**, then **Restart server**. Without any change your server shares every finished game anonymously. To stop it, choose **Off** (`TRAINING_SHARE=off`).
 
-![Export tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/export.png)
+![Export tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/export-receiver.png)
 
 | Setting | `.env` key | What it does | Default |
 |---|---|---|---|
 | Share games for the AI training | `TRAINING_SHARE` | **Off** · **Button per game**: you choose in [Games](Admin-Games) · **Every finished game**: right after the end, failed uploads are tried again. | Every finished game |
 | Anonymous | `TRAINING_SHARE_ANONYMOUS` | Player names become "Player 1", "Player 2" …; the game name and rating texts are left out. | On |
-| Receiver | `TRAINING_SHARE_URL` | Address the games are sent to. | The receiver of this fork |
+| Receiver | – | Fixed for every server, shown read-only: `https://terraforming-mars.baiz.org/api/training-upload`. **Test connection** checks that your server gets through to it (firewall, proxy, DNS) without sending a game. | – |
 
 Only **finished games with at least one human** are shared. Games of AI players alone, running games and imported results never are.
 
@@ -73,4 +73,6 @@ The games go to a small program of its own on the public server of this fork –
 | *… is not finished yet* / *… has no human player* | Only finished games with a human are shared. |
 | *The receiver … refused the game (HTTP 413)* | The game is larger than the receiver takes (very long game). |
 | *The receiver is busy* | Another game was arriving; it is tried again (automatic mode) or click **Share** again. |
-| *fetch failed* | Your server cannot reach the receiver – check its internet access. |
+| *fetch failed* / *… cannot be reached (ENOTFOUND, ECONNREFUSED, no answer within 15 s)* | Your server cannot reach the receiver: check DNS, firewall and proxy for outgoing HTTPS. Click **Test connection** again after the change. |
+| *… answered HTTP 502* | The receiver is down for a moment; uploads are tried again (automatic mode). |
+| *The receiver takes version …* | Your game is older or newer than the receiver: [[Updating]]. |
