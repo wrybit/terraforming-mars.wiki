@@ -8,11 +8,23 @@ In **Create game** (see [[Game options]]) set the **AI** row to 1–4. Humans an
 
 ![Create game with an AI seat](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/create-ai.jpg)
 
-| Strength | Tag | Plays like |
+| Strength | Tag | Plays like | Thinking time | Rollouts | Candidates | Randomness |
+|---|---|---|---|---|---|---|
+| Easy | `[AI-]` | A relaxed opponent – good to learn the game. | 0.75 s | 4 | 4 | 0 % |
+| Normal | `[AI]` | A solid player. | 1.7 s | 16 | 6 | 0 % |
+| Hard | `[AI+]` | Plays to win. Default for every new AI seat. | 2.6 s | 64 | 8 | 0 % |
+
+These are the defaults. The server admin can make each strength stronger or weaker in [Admin → AI opponents](Admin-AI-opponents#strength-of-the-rust-ai), at once and without a restart:
+
+| To make it | Change | Why |
 |---|---|---|
-| Easy | `[AI-]` | A relaxed opponent – good to learn the game. |
-| Normal | `[AI]` | A solid player. |
-| Hard | `[AI+]` | Plays to win. Default for every new AI seat. |
+| Stronger | more **Rollouts** | Each candidate move is played ahead more often – the main lever. |
+| Stronger | more **Candidates** | It considers more moves and overlooks fewer good ones. |
+| Stronger | more **Thinking time** | It searches longer per move (and you wait longer). |
+| Weaker | fewer Rollouts or Candidates | Less searching, more mistakes. |
+| Weaker | more **Randomness** | It now and then takes a slightly worse move – never nonsense. |
+
+*Threads* only make it faster on a server with several cores, not stronger.
 
 The tag is added to the AI's name automatically. You can also add an AI later in the [[Lobby]] waiting room (**Seat an AI**) and choose its strength there.
 

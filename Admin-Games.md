@@ -32,6 +32,7 @@ Each row shows:
 | AI | Version of the Rust AI that plays the game, if any. |
 | Spectator | **Watch** opens the spectator view; for finished games **Show** opens the result. |
 | Player 1–6, AI | Each seat with name, color and current VP (🏆 for the winner); a green dot means the player is online. |
+| Share | Finished games, while sharing is on: sends the game to the AI training ([[Sharing game data]]); **✓ Shared** once done. |
 | Delete | Removes the game for good. |
 
 > Unfinished games are deleted automatically after the number of days set in [Settings → Games](Admin-Settings#games).

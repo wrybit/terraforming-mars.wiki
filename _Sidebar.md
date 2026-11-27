@@ -10,10 +10,11 @@
 
 **Host**
 - [[Installation]]
+- [[Updating]]
 - [[Docker]]
 - [[Configuration]]
 - [[Databases]]
-- [[Updating]]
+- [[Sharing game data]]
 
 **[[Admin]]**
 - [[Dashboard|Admin-Dashboard]]
@@ -24,4 +25,4 @@
 - [[Raw data|Admin-Raw-data]]
 
 **News**
-- [[Changelog]]
+- [Changelog](https://tm.baiz.org/showcase-gallery/feature-log)

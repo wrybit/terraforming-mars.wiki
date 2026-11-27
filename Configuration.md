@@ -22,6 +22,7 @@ An empty value or a missing line means *default*. Variables set when the process
 | Limits | `GAME_QUOTA`, `MIN_RESPONSE_INTERVAL_MS`, `IP_BLOCKLIST` | [Limits](Admin-Settings#limits) |
 | AI opponents | `AI_RUST_EXTRA_WAIT_MS`, `AI_<LEVEL>_<FIELD>`, `AI_DECISION_LOG_DIR`, `AI_TRAINING_FEED` | [AI opponents](Admin-AI-opponents) (own admin page) |
 | Access | `SERVER_ID`, `DISCORD_CLIENT_ID`, `DISCORD_CLIENT_SECRET`, `DISCORD_ADMIN_USER_IDS`, `SESSION_DURATION`, `URL_ROOT` | [Access](Admin-Settings#access) |
+| Export | `TRAINING_SHARE`, `TRAINING_SHARE_ANONYMOUS`, `TRAINING_SHARE_URL` | [Export](Admin-Settings#export) · [[Sharing game data]] |
 | Technical | `PORT`, `HOST`, `CERT_PATH`, `KEY_PATH`, `LOCAL_FS_DB`, `POSTGRES_HOST`, `POSTGRES_TRIM_COUNT`, `DB_COMPRESS_ON_WRITE`, `ASSET_CACHE_MAX_AGE`, `THROW_STATE_ERRORS` | [Technical](Admin-Settings#technical) |
 
 `WAITING_FOR_TIMEOUT` is read when the game is built (`npm run build`) – rebuild after changing it.

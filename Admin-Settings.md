@@ -4,7 +4,7 @@ Back to [[Admin]] · Pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games
 
 Every server setting in the browser – no need to edit the `.env` file by hand. One tab per area; jump to it:
 
-[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Push](#push) · [Technical](#technical)
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Push](#push) · [Technical](#technical)
 
 ## Save and restart
 
@@ -13,6 +13,8 @@ Every server setting in the browser – no need to edit the `.env` file by hand.
 - Below each setting you see its `.env` key – you can also set it in the file. See [[Configuration]] for settings that only exist in the file.
 
 ## Appearance
+
+**Appearance** · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Push](#push) · [Technical](#technical)
 
 How your server presents itself.
 
@@ -32,6 +34,8 @@ How your server presents itself.
 
 ## Games
 
+[Appearance](#appearance) · **Games** · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Push](#push) · [Technical](#technical)
+
 How long games are kept and how the server handles them.
 
 ![Games tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/games.png)
@@ -45,6 +49,8 @@ How long games are kept and how the server handles them.
 
 ## Limits
 
+[Appearance](#appearance) · [Games](#games) · **Limits** · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Push](#push) · [Technical](#technical)
+
 Protection against abuse.
 
 ![Limits tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/limits.png)
@@ -56,6 +62,8 @@ Protection against abuse.
 | Blocked addresses | `IP_BLOCKLIST` | IP addresses, separated by spaces, that get no answer. | None |
 
 ## Chat filter
+
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · **Chat filter** · [Access](#access) · [Export](#export) · [Push](#push) · [Technical](#technical)
 
 Words the lobby chat masks with asterisks.
 
@@ -72,6 +80,8 @@ Words the lobby chat masks with asterisks.
 
 ## Access
 
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · **Access** · [Export](#export) · [Push](#push) · [Technical](#technical)
+
 Who may log in and how.
 
 ![Access tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/access.png)
@@ -87,7 +97,17 @@ Who may log in and how.
 
 > Keep the passphrase secret. Secret fields stay hidden until you click **Show**.
 
+## Export
+
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · **Export** · [Push](#push) · [Technical](#technical)
+
+Share finished games for the AI training: off, a button per game, or every finished game; anonymous by default. All details: [[Sharing game data]].
+
+![Export tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/export.png)
+
 ## Push
+
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · **Push** · [Technical](#technical)
 
 The browser notifications of the [[Lobby]]. This tab has no save button: nothing in it goes into the `.env` file. The old address `/admin-push` opens this tab.
 
@@ -119,6 +139,8 @@ Good to know:
 The last messages the server sent.
 
 ## Technical
+
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Push](#push) · **Technical**
 
 Network, database and caching. Changes here need **Restart server**.
 
