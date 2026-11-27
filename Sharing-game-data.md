@@ -1,16 +1,16 @@
 Help the AI of this fork get better: let your server share its finished games. The AI learns from how people really play – every game against humans makes it a stronger opponent for everybody.
 
-Nothing is shared unless you switch it on. Back to [[Admin]] · Setting: [Settings → Export](Admin-Settings#export)
+Every finished game is shared by default, anonymously. You can switch to a button per game or off. Back to [[Admin]] · Setting: [Settings → Export](Admin-Settings#export)
 
-## Switch it on
+## Change it
 
-**Admin → Settings → Export**, then **Restart server**.
+**Admin → Settings → Export**, then **Restart server**. Without any change your server shares every finished game anonymously. To stop it, choose **Off** (`TRAINING_SHARE=off`).
 
 ![Export tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/export.png)
 
 | Setting | `.env` key | What it does | Default |
 |---|---|---|---|
-| Share games for the AI training | `TRAINING_SHARE` | **Off** · **Button per game**: you choose in [Games](Admin-Games) · **Every finished game**: right after the end, failed uploads are tried again. | Off |
+| Share games for the AI training | `TRAINING_SHARE` | **Off** · **Button per game**: you choose in [Games](Admin-Games) · **Every finished game**: right after the end, failed uploads are tried again. | Every finished game |
 | Anonymous | `TRAINING_SHARE_ANONYMOUS` | Player names become "Player 1", "Player 2" …; the game name and rating texts are left out. | On |
 | Receiver | `TRAINING_SHARE_URL` | Address the games are sent to. | The receiver of this fork |
 
@@ -18,7 +18,7 @@ Only **finished games with at least one human** are shared. Games of AI players 
 
 ### Button per game
 
-In [Admin → Games](Admin-Games) every finished game gets **Share** next to **Delete**. A shared game shows **✓ Shared** instead. With *Every finished game* the button stays, for games that ended before you switched it on.
+In [Admin → Games](Admin-Games) every finished game gets **Share** next to **Delete**. A shared game shows **✓ Shared** instead. With *Every finished game* the button stays, for games that ended before this server shared automatically.
 
 ![Share in the games list](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/share-button.png)
 
@@ -69,7 +69,7 @@ The games go to a small program of its own on the public server of this fork –
 
 | Message | Meaning |
 |---|---|
-| *Sharing is switched off* | Choose a mode in Settings → Export and restart. |
+| *Sharing is switched off* | `TRAINING_SHARE` is `off`: choose another mode in Settings → Export and restart. |
 | *… is not finished yet* / *… has no human player* | Only finished games with a human are shared. |
 | *The receiver … refused the game (HTTP 413)* | The game is larger than the receiver takes (very long game). |
 | *The receiver is busy* | Another game was arriving; it is tried again (automatic mode) or click **Share** again. |
