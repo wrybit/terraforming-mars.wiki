@@ -6,7 +6,7 @@ Every finished game is shared by default, anonymously. You can switch to a butto
 
 **Admin → Settings → Export**, then **Restart server**. Without any change your server shares every finished game anonymously. To stop it, choose **Off** (`TRAINING_SHARE=off`).
 
-![Export tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/export-receiver.png)
+![Export tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/export-switch.png)
 
 | Setting | `.env` key | What it does | Default |
 |---|---|---|---|

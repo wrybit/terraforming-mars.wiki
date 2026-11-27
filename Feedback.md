@@ -6,7 +6,7 @@ Off by default. Back to [[Admin]] · Setting: [Settings → Feedback](Admin-Sett
 
 **Admin → Settings → Feedback → Feedback function**, then **Save**. It applies at once, no restart needed.
 
-![Feedback tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/feedback.png)
+![Feedback tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/feedback-switch.png)
 
 ## How players open it
 

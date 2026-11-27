@@ -103,7 +103,7 @@ Who may log in and how.
 
 Share finished games for the AI training: every finished game (default), a button per game, or off; anonymous by default. The receiver is fixed and shown read-only; **Test connection** checks that your server reaches it. All details: [[Sharing game data]].
 
-![Export tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/export-receiver.png)
+![Export tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/export-switch.png)
 
 ## Feedback
 
@@ -111,7 +111,7 @@ Share finished games for the AI training: every finished game (default), a butto
 
 Lets testers send feedback with a screenshot (key **O**, menu or shaking the phone). Off by default. It becomes a public issue of this fork on GitHub, sent with the tester's own GitHub account. All details: [[Feedback]].
 
-![Feedback tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/feedback.png)
+![Feedback tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/feedback-switch.png)
 
 | Setting | `.env` key | What it does | Default |
 |---|---|---|---|
