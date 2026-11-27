@@ -30,7 +30,7 @@ It recognises the installation and asks no installation questions. Instead it sh
 - **Rust AI:** installed and newest version.
 - **Runs as:** how the server runs and on which port.
 
-![The installer finds an installation and offers the update](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/installer-update.png)
+![The installer finds an installation and offers the update](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/installer-update-panel.png)
 
 Choose **Update now**. The installer only does what is needed: new code, dependencies and build, a newer Rust AI, restart of the server, check. Your `.env`, your games and the Rust AI settings stay. **Change settings** leads to the full installation questions instead.
 
