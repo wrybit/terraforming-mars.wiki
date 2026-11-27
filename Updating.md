@@ -24,6 +24,8 @@ irm https://terraforming-mars.baiz.org/install | iex        # Windows
 
 It finds the existing installation, offers your current settings as defaults, gets the new code (*Update code*), builds and restarts the server. Your `.env` and your games stay.
 
+![The installer updating an existing installation](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/installer-update.png)
+
 ### By hand
 
 In the folder of the game:
