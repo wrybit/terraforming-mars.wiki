@@ -47,7 +47,7 @@ SQLite (the default) for a private server, PostgreSQL for many players. See [[Da
 That is the PostgreSQL default for unfinished games. Set **Delete unfinished games after** in [Admin → Settings → Games](Admin-Settings#games).
 
 ### How do I update?
-Run the installer again, or `git pull` and rebuild. With Docker: `docker compose up -d --build`.
+See [[Updating]]: run the installer again, or `git pull` and rebuild. The Rust AI updates with **Install now** in the admin page.
 
 ## About this project
 

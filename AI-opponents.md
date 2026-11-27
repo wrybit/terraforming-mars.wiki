@@ -44,4 +44,4 @@ Games of humans against the AI count in the statistics. Games with only AI playe
 
 ## For server admins
 
-Which AI engine runs and how strong each level is: [Admin → Settings → AI opponents](Admin-Settings#ai-opponents). Installing the optional Rust AI: [[Installation]].
+How strong each level is and what the AI can play: [Admin → AI opponents](Admin-AI-opponents). Installing the Rust AI: [[Installation]]. New versions: [[Updating]].

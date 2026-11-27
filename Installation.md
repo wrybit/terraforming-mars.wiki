@@ -18,7 +18,7 @@ irm https://terraforming-mars.baiz.org/install | iex        # Windows
 
 ### Game server
 
-Needs Node.js 22 and Git. Includes the built-in AI.
+Needs Node.js 22 and Git. For AI players add the [Rust AI](#rust-ai).
 
 ```bash
 git clone https://github.com/wrybit/terraforming-mars.git
@@ -37,20 +37,21 @@ npm run start                # http://localhost:8080, admin: /admin
 
 Run permanently: `docker compose up -d`, or a systemd unit with `ExecStart=/usr/bin/node build/src/server/server.js` and `WorkingDirectory=` set to the folder.
 
-Update: `git pull && npm ci && npm run build`, then restart.
+Update: see [[Updating]].
 
-### Rust AI (optional)
+### Rust AI
 
-Not a separate service: a single program the game server starts itself, with its data built in. The installer offers it; by hand, take the package for your system from the [latest Rust AI release](https://github.com/wrybit/terraforming-mars/releases/tag/rust-ai-1.10) – `linux-x64`, `linux-arm64`, `macos-arm64`, `macos-x64` or `windows-x64`. In Docker always use a **Linux** package (`linux-arm64` on Apple silicon).
+Plays the AI seats. Without it, *Create game* offers no AI players. Not a separate service: a single program the game server starts itself, with its data built in. The installer offers it; by hand, take the package for your system from the [Rust AI releases](https://github.com/wrybit/terraforming-mars/releases) (newest `rust-ai-…` on top) – `linux-x64`, `linux-arm64`, `macos-arm64`, `macos-x64` or `windows-x64`. In Docker always use a **Linux** package (`linux-arm64` on Apple silicon).
 
 ```bash
-curl -LO https://github.com/wrybit/terraforming-mars/releases/download/rust-ai-1.10/rust-ai-1.10-linux-x64.tar.gz
-curl -LO https://github.com/wrybit/terraforming-mars/releases/download/rust-ai-1.10/rust-ai-1.10-linux-x64.tar.gz.sha256
-sha256sum -c rust-ai-1.10-linux-x64.tar.gz.sha256
-mkdir -p db/rust-ai && tar -xzf rust-ai-1.10-linux-x64.tar.gz -C db/rust-ai
+v=1.12                       # newest version from the releases page
+curl -LO https://github.com/wrybit/terraforming-mars/releases/download/rust-ai-$v/rust-ai-$v-linux-x64.tar.gz
+curl -LO https://github.com/wrybit/terraforming-mars/releases/download/rust-ai-$v/rust-ai-$v-linux-x64.tar.gz.sha256
+sha256sum -c rust-ai-$v-linux-x64.tar.gz.sha256
+mkdir -p db/rust-ai && tar -xzf rust-ai-$v-linux-x64.tar.gz -C db/rust-ai
 ```
 
-Set `AI_ENGINE=rust` in `.env` (or switch it in `/admin`), restart (Docker: `docker compose up -d`). Missing or unsupported → the built-in AI plays. New versions: the admin page shows them, **Install now** installs them (see [Admin settings](Admin-Settings#what-the-ai-can-play)).
+Restart the server (Docker: `docker compose up -d`). [Admin → AI opponents](Admin-AI-opponents#what-the-ai-can-play) then shows its version and what it can play. New versions: [[Updating]].
 
 ## AI agents
 
@@ -70,11 +71,11 @@ Windows: same with `install.ps1` and `--run-mode=windows-task`. All options: `--
 
 ## AI opponents
 
-Included and ready. In *Create game* choose number and strength (AI-, AI, AI+). The robot icon shows what the AI can play.
+With the [Rust AI](#rust-ai) installed: in *Create game* choose number and strength (AI-, AI, AI+). The robot icon shows what the AI can play.
 
 ![Create game with an AI player](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/create-game-ai.png)
 
-Stronger AI: choose *Rust AI* in the quick install, or see [Rust AI](#rust-ai-optional).
+The AI players need the Rust AI: choose *Rust AI* in the quick install, or see [Rust AI](#rust-ai).
 
 ## Troubleshooting
 

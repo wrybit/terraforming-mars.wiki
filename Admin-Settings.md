@@ -1,15 +1,15 @@
 # Admin: Settings
 
-Back to [[Admin]] · Pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[Push|Admin-Push]] · **Settings** · [[Raw data|Admin-Raw-data]]
+Back to [[Admin]] · Pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[AI opponents|Admin-AI-opponents]] · **Settings** · [[Raw data|Admin-Raw-data]]
 
 Every server setting in the browser – no need to edit the `.env` file by hand. One tab per area; jump to it:
 
-[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [AI opponents](#ai-opponents) · [Access](#access) · [Technical](#technical)
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Push](#push) · [Technical](#technical)
 
 ## Save and restart
 
 - **Save** writes the changes to the `.env` file. An empty field removes the line, so the default applies.
-- Most settings take effect after **Restart server**. The AI settings take effect at once.
+- Most settings take effect after **Restart server**.
 - Below each setting you see its `.env` key – you can also set it in the file. See [[Configuration]] for settings that only exist in the file.
 
 ## Appearance
@@ -70,54 +70,6 @@ Words the lobby chat masks with asterisks.
 
 > The screenshot shows placeholder words.
 
-## AI opponents
-
-Which AI plays the AI seats and how strong it is. All settings here take effect at once – no restart.
-
-![AI opponents tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/ai-opponents.png)
-
-### Server load
-
-Live processor, core and memory load, split into game server, AI and other programs. Use it to see how much strength your server can handle. The AI share is only measured on Linux servers.
-
-### AI program
-
-| Setting | `.env` key | What it does | Default |
-|---|---|---|---|
-| AI engine | `AI_ENGINE` | Program that plays the AI seats of new games: TypeScript or Rust. Running games keep theirs. | TypeScript |
-| TypeScript as a stand-in | `AI_TYPESCRIPT_FALLBACK` | On: settings the Rust AI cannot play get the TypeScript AI, and it decides when the Rust AI drops out mid-game. Off: such settings count as not compatible with the AI; mid-game a standard move decides. | On |
-| Fallback to TypeScript after (ms) | `AI_RUST_EXTRA_WAIT_MS` | Extra time on top of the thinking time. Without an answer of the Rust AI by then, the TypeScript AI decides. | `10000` |
-
-The Rust AI needs the Rust AI package – see [[Installation]].
-
-### Strength of the Rust AI
-
-One column per strength (Easy `AI-`, Normal `AI`, Hard `AI+`). Keys follow `AI_<LEVEL>_<FIELD>`, e.g. `AI_HARD_ROLLOUTS`.
-
-| Row | Key field | What it does | Easy / Normal / Hard |
-|---|---|---|---|
-| Thinking time (ms) | `THINKING_MS` | Per move while humans play along. Without humans the AI plays at full speed. | 750 / 1700 / 2600 |
-| Rollouts | `ROLLOUTS` | Games played ahead per candidate move. The main lever of strength. | 4 / 16 / 64 |
-| Candidates | `CANDIDATES` | Moves the AI considers at all. Fewer: it overlooks good moves. | 4 / 6 / 8 |
-| Lookahead (moves) | `HORIZON` | How far each rollout looks ahead. 0: to the end of the game. | 0 / 0 / 0 |
-| Randomness (%) | `RANDOMNESS` | 0: always the best move. Higher: more often a slightly worse one, never nonsense. | 0 / 0 / 0 |
-| Threads | `THREADS` | Processor cores per decision. More is faster, not stronger. Capped at the server's cores. | 1 / 2 / 2 |
-
-> Slow server? Lower the rollouts first, or raise the thinking time.
-
-### What the AI can play
-
-Lists the expansions, options and boards each AI engine supports. Settings outside this list make a game *not compatible with the AI* (or hand the seat to the TypeScript stand-in). The Rust column stays empty until the Rust AI package is installed.
-
-Below the version line: the result of the last update check – *Up to date*, *Version … is available* or *Updated to version …*. The server looks on GitHub every 6 hours but never installs on its own. Next to it: **Check now** and, when a newer version waits, **Install now** – the only way an update gets installed. It never installs the Rust AI where there is none, and never goes back to an older version. The replaced version is kept in `db/rust-ai/.previous` – copy it back to undo an update.
-
-### Training data
-
-| Setting | `.env` key | What it does | Empty means |
-|---|---|---|---|
-| Folder for decision logs | `AI_DECISION_LOG_DIR` | The AI writes every decision there (for training). | No logs |
-| AI test runs in the lobby | `AI_TRAINING_FEED` | Address of an AI test run feed, e.g. `http://…/api/lobby-feed?instance=<name>`. The lobby shows its running and last finished games. | None |
-
 ## Access
 
 Who may log in and how.
@@ -134,6 +86,37 @@ Who may log in and how.
 | Public address | `URL_ROOT` | Root address of this server, used for login redirects. | – |
 
 > Keep the passphrase secret. Secret fields stay hidden until you click **Show**.
+
+## Push
+
+The browser notifications of the [[Lobby]]. This tab has no save button: nothing in it goes into the `.env` file. The old address `/admin-push` opens this tab.
+
+![Push tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/push.png)
+
+### Key figures
+Subscribed browsers, messages delivered lately, events with push, notifications that only work while the page is open, and how long a subscription lives without a lobby visit (30 days).
+
+**Delay of test messages** (top right): time between clicking a test button and sending – enough to switch to another app and see the notification arrive like a real one.
+
+### Messages
+One card per message. Each card says when it fires, who gets it, when it is **not** sent, how it is shown, the deep link and a preview.
+
+| Message | Fires when | Goes to |
+|---|---|---|
+| Somebody joined your game | A player takes a free seat. | The host. |
+| Somebody asks to join | A player removed twice by the host tries again. | The host, who can let them in or decline. |
+| The game has started | The host starts, or the last seat gets ready. | Everybody seated in the lobby, except whoever started it. |
+| Your turn | The open game page notices it is your move. | Only the open game tab – no push. |
+
+**Send test to this browser** shows the message in your own browser.
+
+Good to know:
+- If the page is in front, players see a message inside the page instead of a system notification.
+- Players can switch each message off in the game settings.
+- A host who can be reached by push keeps the open game for 30 minutes with the lobby closed (otherwise 45 seconds).
+
+### Recent deliveries
+The last messages the server sent.
 
 ## Technical
 

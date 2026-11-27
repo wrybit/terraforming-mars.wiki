@@ -1,6 +1,6 @@
 # Admin: Players
 
-Clean up player names in the statistics. Back to [[Admin]] · Pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games]] · **Players** · [[Push|Admin-Push]] · [[Settings|Admin-Settings]] · [[Raw data|Admin-Raw-data]]
+Clean up player names in the statistics. Back to [[Admin]] · Pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games]] · **Players** · [[AI opponents|Admin-AI-opponents]] · [[Settings|Admin-Settings]] · [[Raw data|Admin-Raw-data]]
 
 There are no accounts, so the same person may play as "Ada", "ada" and "Ada L." – the statistics would count three players. This page merges them.
 

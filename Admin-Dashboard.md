@@ -1,11 +1,19 @@
 # Admin: Dashboard
 
-Overview of your server. Back to [[Admin]] · Pages: **Dashboard** · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[Push|Admin-Push]] · [[Settings|Admin-Settings]] · [[Raw data|Admin-Raw-data]]
+Overview of your server. Back to [[Admin]] · Pages: **Dashboard** · [[Games|Admin-Games]] · [[Players|Admin-Players]] · [[AI opponents|Admin-AI-opponents]] · [[Settings|Admin-Settings]] · [[Raw data|Admin-Raw-data]]
 
 
 ![Dashboard](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/dashboard-overview.jpg)
 
-**Refresh** reloads all cards; the time next to it shows when they were read.
+**Refresh** reloads all cards; the time next to it shows when they were read. The cards load one by one, each with its own spinner.
+
+## Update notices
+At the bottom of the **Games** card, only while there is something to do:
+
+- **Rust AI**: *Version … is available* with **Install now** – the same as on the [[AI opponents|Admin-AI-opponents#updates-of-the-rust-ai]] page.
+- **Game server**: how many commits the server is behind, with **Update to latest**. This needs an update script of the server operator that reports new commits; a plain installation does not show it.
+
+Details: [[Updating]].
 
 ## Server
 Logo and name of the server ([Settings → Appearance](Admin-Settings#appearance)), host name, operating system, architecture, Node.js version, how long the game server and the machine have been running, the deployed version (commit and date) and whether the **public address** (`URL_ROOT`) answers from outside.
@@ -34,7 +42,7 @@ Share of each day the server was running, plus the last server starts. Gaps show
 Players with an open game page, in 5-minute steps: one line per day, today highlighted, plus the average. Good for picking a quiet time for updates.
 
 ## Rust AI fallbacks
-How often in the last 24 hours the Rust AI had to hand a decision to the TypeScript AI (no answer in time, an error, or a setting it can't play). The table lists the latest cases with game, generation, decision and reason. See [AI opponents](Admin-Settings#ai-opponents).
+How often in the last 24 hours the Rust AI gave no usable answer (no answer in time, an error), so a standard move decided instead. The table lists the latest cases with game, generation, decision and reason. The waiting time is set on [[AI opponents|Admin-AI-opponents#ai-program]].
 
 ## Recent commits
 The last ten changes of the code; the running version is highlighted. **Restart server** restarts the game server.

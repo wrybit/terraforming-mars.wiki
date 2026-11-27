@@ -13,12 +13,13 @@
 - [[Docker]]
 - [[Configuration]]
 - [[Databases]]
+- [[Updating]]
 
 **[[Admin]]**
 - [[Dashboard|Admin-Dashboard]]
 - [[Games|Admin-Games]]
 - [[Players|Admin-Players]]
-- [[Push|Admin-Push]]
+- [[AI opponents|Admin-AI-opponents]]
 - [[Settings|Admin-Settings]]
 - [[Raw data|Admin-Raw-data]]
 

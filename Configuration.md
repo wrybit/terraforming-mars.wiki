@@ -2,7 +2,7 @@
 
 All settings of the server live in one file: **`.env`** in the server folder. The installer writes it for you; by hand: `cp .env.sample .env`.
 
-You rarely need to edit it: almost everything can be changed in the browser under [Admin → Settings](Admin-Settings), which writes into the same file. Changes apply after **Restart server** (AI settings at once).
+You rarely need to edit it: almost everything can be changed in the browser under [Admin → Settings](Admin-Settings) and [Admin → AI opponents](Admin-AI-opponents), which write into the same file. Changes apply after **Restart server** (AI settings at once).
 
 ```ini
 # .env – one setting per line, # starts a comment
@@ -20,7 +20,7 @@ An empty value or a missing line means *default*. Variables set when the process
 | Appearance | `SERVER_NAME`, `SERVER_LOGO_NAME`, `SERVER_LOGO_IMAGE`, `TITLE_LONG`, `TITLE_SHORT`, `FAVICON_ICON`, `FAVICON_COLOR` | [Appearance](Admin-Settings#appearance) |
 | Games | `MAX_GAME_DAYS`, `COMPRESS_COMPLETED_GAMES_DAYS`, `WAITING_FOR_TIMEOUT`, `GAME_CACHE` | [Games](Admin-Settings#games) |
 | Limits | `GAME_QUOTA`, `MIN_RESPONSE_INTERVAL_MS`, `IP_BLOCKLIST` | [Limits](Admin-Settings#limits) |
-| AI opponents | `AI_ENGINE`, `AI_TYPESCRIPT_FALLBACK`, `AI_RUST_EXTRA_WAIT_MS`, `AI_<LEVEL>_<FIELD>`, `AI_DECISION_LOG_DIR`, `AI_TRAINING_FEED` | [AI opponents](Admin-Settings#ai-opponents) |
+| AI opponents | `AI_RUST_EXTRA_WAIT_MS`, `AI_<LEVEL>_<FIELD>`, `AI_DECISION_LOG_DIR`, `AI_TRAINING_FEED` | [AI opponents](Admin-AI-opponents) (own admin page) |
 | Access | `SERVER_ID`, `DISCORD_CLIENT_ID`, `DISCORD_CLIENT_SECRET`, `DISCORD_ADMIN_USER_IDS`, `SESSION_DURATION`, `URL_ROOT` | [Access](Admin-Settings#access) |
 | Technical | `PORT`, `HOST`, `CERT_PATH`, `KEY_PATH`, `LOCAL_FS_DB`, `POSTGRES_HOST`, `POSTGRES_TRIM_COUNT`, `DB_COMPRESS_ON_WRITE`, `ASSET_CACHE_MAX_AGE`, `THROW_STATE_ERRORS` | [Technical](Admin-Settings#technical) |
 

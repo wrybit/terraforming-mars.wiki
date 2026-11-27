@@ -19,6 +19,6 @@ After the login, the top bar leads to six pages:
 | [Dashboard](Admin-Dashboard) | Server health at a glance: processor, memory, disk, players online, availability, restart. |
 | [Games](Admin-Games) | All running and finished games: watch, delete, roll back, import results. |
 | [Players](Admin-Players) | Merge duplicate player names in the statistics. |
-| [Push](Admin-Push) | The browser notifications of the lobby, with test buttons. |
-| [Settings](Admin-Settings) | Every server setting: appearance, games, limits, chat filter, AI opponents, access, technical. |
+| [AI opponents](Admin-AI-opponents) | Strength of the AI, what it can play, its version and updates. |
+| [Settings](Admin-Settings) | Every server setting: appearance, games, limits, chat filter, access, push notifications, technical. |
 | [Raw data](Admin-Raw-data) | The server's data as JSON: games, visitors, metrics, memory snapshot. |
