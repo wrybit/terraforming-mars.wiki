@@ -12,15 +12,15 @@ Games are saved after every move. After the restart everybody continues exactly 
 
 ### With the installer
 
-Start the installer in the folder of your installation:
+Start the installer in the folder of your installation. `~/terraforming-mars` is only the usual place: use the path of your own game.
 
 ```bash
-cd ~/terraforming-mars
+cd ~/terraforming-mars      # the folder of YOUR game – change it if yours is elsewhere
 curl https://terraforming-mars.baiz.org/install | sh        # Linux / macOS
 ```
 
 ```powershell
-cd ~\terraforming-mars
+cd ~\terraforming-mars      # the folder of YOUR game – change it if yours is elsewhere
 irm https://terraforming-mars.baiz.org/install | iex        # Windows
 ```
 
