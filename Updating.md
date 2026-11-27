@@ -12,19 +12,31 @@ Games are saved after every move. After the restart everybody continues exactly 
 
 ### With the installer
 
-Run the same command as for the [installation](Installation#quick-install) again and choose the same folder:
+Start the installer in the folder of your installation:
 
 ```bash
+cd ~/terraforming-mars
 curl https://terraforming-mars.baiz.org/install | sh        # Linux / macOS
 ```
 
 ```powershell
+cd ~\terraforming-mars
 irm https://terraforming-mars.baiz.org/install | iex        # Windows
 ```
 
-It finds the existing installation, offers your current settings as defaults, gets the new code (*Update code*), builds and restarts the server. Your `.env` and your games stay.
+It recognises the installation and asks no installation questions. Instead it shows what you run and what is new:
 
-![The installer updating an existing installation](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/installer-update.png)
+- **Game:** installed and newest version, how many changes are missing, how old your version is and when you last updated, plus the titles of the newest changes.
+- **Rust AI:** installed and newest version.
+- **Runs as:** how the server runs and on which port.
+
+![The installer finds an installation and offers the update](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/installer-update.png)
+
+Choose **Update now**. The installer only does what is needed: new code, dependencies and build, a newer Rust AI, restart of the server, check. Your `.env`, your games and the Rust AI settings stay. **Change settings** leads to the full installation questions instead.
+
+![The update is done](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/installer-update-done.png)
+
+Started somewhere else, the installer asks for the folder first, with the current folder already filled in. If an installation is there, the update screen follows.
 
 ### By hand
 
@@ -88,7 +100,7 @@ git pull --ff-only && npm ci && npm run build
 # restart the way the server runs (systemd, launchd, Docker, …)
 ```
 
-Docker: `git pull --ff-only && docker compose up -d --build`. Or rerun the installer without questions: `bash install.sh --defaults --yes` (keeps `.env`).
+Docker: `git pull --ff-only && docker compose up -d --build`. Or the installer without questions, in the folder of the installation: `bash install.sh --update` (keeps `.env`, restarts the service).
 
 - **Check:** `curl -s -o /dev/null -w '%{http_code}' localhost:<port>` prints `200`, and the commit in the footer of the start page is the new one.
 - **Rust AI:** don't touch `db/rust-ai` – the admin installs AI updates with **Install now**.
