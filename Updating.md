@@ -1,5 +1,3 @@
-# Updating
-
 The game and the AI are updated separately: the **game server** comes from this repository, the **Rust AI** (the program that plays the AI seats) from the [releases](https://github.com/wrybit/terraforming-mars/releases).
 
 | [Game server](#game-server) | [Rust AI](#rust-ai) | [AI agents](#ai-agents) |
