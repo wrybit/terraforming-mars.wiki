@@ -31,13 +31,13 @@ Player ids never leave: the address of a game is the spectator link, which only 
 
 A report becomes a **public issue** of [wrybit/terraforming-mars](https://github.com/wrybit/terraforming-mars/issues), submitted with the player's **own GitHub account** – no token or mail account on your server.
 
-1. **Send feedback** puts the screenshot into the clipboard.
-2. **Open GitHub** opens a new issue, already filled in with text, markers and details.
-3. The player pastes the screenshot (Ctrl+V / ⌘V, on the phone: paste) and submits.
+1. **Send feedback** puts the screenshot into the clipboard. The form makes way for a card *Almost done: paste the screenshot into the issue* with the copied picture and three steps.
+2. **Open GitHub** opens a new issue, already filled in with text, markers and details; the place for the picture is marked in bold.
+3. The player pastes the screenshot – the card shows the keys of the device (⌘ V on a Mac, Ctrl V elsewhere, a long touch → *Paste* on phones) – and submits.
 
-![After sending](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/feedback/overlay-github.png)
+![After sending](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/feedback/steps.png)
 
-<img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/feedback/phone.png" width="300" alt="On a phone">
+<img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/feedback/steps-phone.png" width="300" alt="On a phone">
 
 > Players need a GitHub account to submit. Everything in the issue is public – the overlay says so before sending.
 
@@ -46,5 +46,6 @@ A report becomes a **public issue** of [wrybit/terraforming-mars](https://github
 | Problem | Meaning |
 |---|---|
 | No **Feedback** in the menu | The function is off: switch it on in Settings → Feedback. |
-| *Copy the screenshot* instead of *The screenshot is in your clipboard* | The browser refused the clipboard (it needs HTTPS). Click **Copy screenshot**, then paste. |
+| *Not in your clipboard yet* on the card | The browser refused the clipboard (it needs HTTPS). Click **Copy screenshot**, then paste. |
+| 404 on GitHub | Issues are switched off in the repository (forks start without): Settings → General → Features → Issues. |
 | Nothing happens when shaking | iPhones ask for the motion sensor once; open the feedback from the menu instead. |
