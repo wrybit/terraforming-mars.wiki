@@ -4,7 +4,7 @@ Back to [[Admin]] · Pages: [[Dashboard|Admin-Dashboard]] · [[Games|Admin-Games
 
 Every server setting in the browser – no need to edit the `.env` file by hand. One tab per area; jump to it:
 
-[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Push](#push) · [Technical](#technical)
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Feedback](#feedback) · [Push](#push) · [Technical](#technical)
 
 ## Save and restart
 
@@ -14,7 +14,7 @@ Every server setting in the browser – no need to edit the `.env` file by hand.
 
 ## Appearance
 
-**Appearance** · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Push](#push) · [Technical](#technical)
+**Appearance** · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Feedback](#feedback) · [Push](#push) · [Technical](#technical)
 
 How your server presents itself.
 
@@ -34,7 +34,7 @@ How your server presents itself.
 
 ## Games
 
-[Appearance](#appearance) · **Games** · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Push](#push) · [Technical](#technical)
+[Appearance](#appearance) · **Games** · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Feedback](#feedback) · [Push](#push) · [Technical](#technical)
 
 How long games are kept and how the server handles them.
 
@@ -49,7 +49,7 @@ How long games are kept and how the server handles them.
 
 ## Limits
 
-[Appearance](#appearance) · [Games](#games) · **Limits** · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Push](#push) · [Technical](#technical)
+[Appearance](#appearance) · [Games](#games) · **Limits** · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Feedback](#feedback) · [Push](#push) · [Technical](#technical)
 
 Protection against abuse.
 
@@ -63,7 +63,7 @@ Protection against abuse.
 
 ## Chat filter
 
-[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · **Chat filter** · [Access](#access) · [Export](#export) · [Push](#push) · [Technical](#technical)
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · **Chat filter** · [Access](#access) · [Export](#export) · [Feedback](#feedback) · [Push](#push) · [Technical](#technical)
 
 Words the lobby chat masks with asterisks.
 
@@ -80,7 +80,7 @@ Words the lobby chat masks with asterisks.
 
 ## Access
 
-[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · **Access** · [Export](#export) · [Push](#push) · [Technical](#technical)
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · **Access** · [Export](#export) · [Feedback](#feedback) · [Push](#push) · [Technical](#technical)
 
 Who may log in and how.
 
@@ -99,15 +99,27 @@ Who may log in and how.
 
 ## Export
 
-[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · **Export** · [Push](#push) · [Technical](#technical)
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · **Export** · [Feedback](#feedback) · [Push](#push) · [Technical](#technical)
 
 Share finished games for the AI training: every finished game (default), a button per game, or off; anonymous by default. The receiver is fixed and shown read-only; **Test connection** checks that your server reaches it. All details: [[Sharing game data]].
 
 ![Export tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/export-receiver.png)
 
+## Feedback
+
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · **Feedback** · [Push](#push) · [Technical](#technical)
+
+Lets testers send feedback with a screenshot (key **O**, menu or shaking the phone). Off by default. It becomes a public issue of this fork on GitHub, sent with the tester's own GitHub account. All details: [[Feedback]].
+
+![Feedback tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/feedback.png)
+
+| Setting | `.env` key | What it does | Default |
+|---|---|---|---|
+| Feedback function | `FEEDBACK` | Menu entry, key O and shaking open the feedback window. | Off |
+
 ## Push
 
-[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · **Push** · [Technical](#technical)
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Feedback](#feedback) · **Push** · [Technical](#technical)
 
 The browser notifications of the [[Lobby]]. This tab has no save button: nothing in it goes into the `.env` file. The old address `/admin-push` opens this tab.
 
@@ -140,7 +152,7 @@ The last messages the server sent.
 
 ## Technical
 
-[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Push](#push) · **Technical**
+[Appearance](#appearance) · [Games](#games) · [Limits](#limits) · [Chat filter](#chat-filter) · [Access](#access) · [Export](#export) · [Feedback](#feedback) · [Push](#push) · **Technical**
 
 Network, database and caching. Changes here need **Restart server**.
 

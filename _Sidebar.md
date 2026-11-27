@@ -15,6 +15,7 @@
 - [[Configuration]]
 - [[Databases]]
 - [[Sharing game data]]
+- [[Feedback]]
 
 **[[Admin]]**
 - [[Dashboard|Admin-Dashboard]]
