@@ -53,11 +53,11 @@ How long games are kept and how the server handles them.
 
 Protection against abuse.
 
-![Limits tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/limits.png)
+![Limits tab](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/admin/limits-rows.png)
 
 | Setting | `.env` key | What it does | Empty means |
 |---|---|---|---|
-| New games per address | `GAME_QUOTA` | How many games one address may create, e.g. `{"limit":3,"per":"10m"}` or a list of such limits. | Unlimited |
+| New games per address | `GAME_QUOTA` | How many games one address may create, as rows like *5 games per 10 minutes*. **Add limit** adds another one; every limit applies (e.g. a short burst and a daily maximum). In the `.env` it is stored as JSON: `[{"limit":5,"per":"10m"},{"limit":30,"per":"1d"}]`. | Unlimited |
 | Minimum time between inputs (ms) | `MIN_RESPONSE_INTERVAL_MS` | Faster inputs of a player are refused (against bots). | `0` = no limit |
 | Blocked addresses | `IP_BLOCKLIST` | IP addresses, separated by spaces, that get no answer. | None |
 
