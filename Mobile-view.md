@@ -2,9 +2,17 @@
 
 The whole game works on a phone – no app, just the browser. On small screens the game switches to a layout made for one hand.
 
-| Mars | Actions | Lobby |
+| **Start page** | **Choosing cards** | **Mars** |
 |---|---|---|
-| ![Mars](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile-game.jpg) | ![Actions](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile-actions.jpg) | ![Lobby on a phone](https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile-lobby.jpg) |
+| <img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile/start.jpg" width="240" alt="Start page"> | <img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile/setup-selected.jpg" width="240" alt="Choosing cards"> | <img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile/mars.jpg" width="240" alt="Mars"> |
+| **Actions** | **Cards list** | **Card filter** |
+| <img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile/actions.jpg" width="240" alt="Actions"> | <img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile/cards.jpg" width="240" alt="Cards list"> | <img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile/hand-filter.jpg" width="240" alt="Card filter"> |
+| **Colonies** | **Turmoil** | **Statistics** |
+| <img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile/ext-colonies.jpg" width="240" alt="Colonies"> | <img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile/ext-turmoil.jpg" width="240" alt="Turmoil"> | <img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile/stats.jpg" width="240" alt="Statistics"> |
+| **You won** | **Final scores** | **Waiting room** |
+| <img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile/results-win.jpg" width="240" alt="You won"> | <img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile/results-multi.jpg" width="240" alt="Final scores"> | <img src="https://raw.githubusercontent.com/wiki/wrybit/terraforming-mars/images/mobile/lobby.jpg" width="240" alt="Waiting room"> |
+
+More screens, also on tablet and desktop: **[Showcase gallery](https://tm.baiz.org/showcase-gallery/)**.
 
 ## Top bar
 Generation, oxygen, temperature, oceans and your M€ with income – always visible.
