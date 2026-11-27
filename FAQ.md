@@ -2,7 +2,7 @@
 
 ## Playing
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ Do I need an account?**
 
@@ -10,7 +10,7 @@ No. In the [[Lobby]] you pick a name and a picture; they are stored only in your
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ I lost my game link.**
 
@@ -18,7 +18,7 @@ Open the [[Lobby]] in the same browser: your games are listed there and your own
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ How do I invite friends?**
 
@@ -26,7 +26,7 @@ Open the game in the lobby, open its waiting room and **Copy link**. Or leave se
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ Can I play against the computer?**
 
@@ -34,7 +34,7 @@ Yes – set the AI row in **Create game**. Three strengths, works with most expa
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ Why did my AI players disappear?**
 
@@ -42,7 +42,7 @@ You picked an expansion or option the AI can't play yet. Options with the 🤖 i
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ Can I take a move back?**
 
@@ -50,7 +50,7 @@ Only if the game was created with **Allow undo** ([[Game options]]). Otherwise a
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ Does it work on my phone?**
 
@@ -58,7 +58,7 @@ Yes, in the browser. See [[Mobile view]].
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ How do I change the language?**
 
@@ -66,7 +66,7 @@ With the flag button at the top of the game – 17 languages.
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ What do the keyboard keys on the buttons mean?**
 
@@ -74,7 +74,7 @@ Every main button has a shortcut, shown as a small keycap on the button (for exa
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ Where are the rules?**
 
@@ -84,7 +84,7 @@ Use the official rulebooks of FryxGames for the base game and its expansions. Th
 
 ## Running a server
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ How do I run my own server?**
 
@@ -92,7 +92,7 @@ One command – see [[Installation]]. With Docker: [[Docker]].
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ Where are the settings?**
 
@@ -100,7 +100,7 @@ In the browser under `/admin` → [[Settings|Admin-Settings]]. Everything is sto
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ Can my server help the AI get better?**
 
@@ -108,7 +108,7 @@ Yes – switch on [[Sharing game data]] in Admin → Settings → Export. Finish
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ Which database should I use?**
 
@@ -116,7 +116,7 @@ SQLite (the default) for a private server, PostgreSQL for many players. See [[Da
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ My games disappear after 10 days!**
 
@@ -124,7 +124,7 @@ That is the PostgreSQL default for unfinished games. Set **Delete unfinished gam
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ How do I update?**
 
@@ -134,7 +134,7 @@ See [[Updating]]: start the installer in the folder of your installation – it 
 
 ## About this project
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ Is this the official game?**
 
@@ -142,7 +142,7 @@ No. This is a fan-made fork of the open-source [terraforming-mars](https://githu
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ What changed lately?**
 
@@ -150,7 +150,7 @@ See the [Changelog](https://tm.baiz.org/showcase-gallery/feature-log).
 
 </td></tr></table>
 
-<table><tr><td>
+<table width="100%"><tr><td>
 
 **❓ I found a bug.**
 
